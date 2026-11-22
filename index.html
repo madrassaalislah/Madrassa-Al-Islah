@@ -1,10 +1,8 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Madrasa Al-Islah | Official Website</title>
 
     <style>
@@ -15,16 +13,16 @@
         body {
             margin: 0;
             font-family: Arial, Helvetica, sans-serif;
-            background: #f4f7f5;
-            color: #25332e;
+            background: #f5f9f6;
+            color: #263b30;
             line-height: 1.7;
         }
 
         header {
-            background: #075e46;
+            background: linear-gradient(135deg, #06482f, #087b50);
             color: white;
             text-align: center;
-            padding: 45px 15px;
+            padding: 38px 15px;
         }
 
         header h1 {
@@ -33,13 +31,13 @@
         }
 
         header p {
-            margin-bottom: 0;
+            margin: 8px 0 0;
             font-size: 16px;
         }
 
         nav {
-            background: #064b39;
-            padding: 14px 8px;
+            background: #043c27;
+            padding: 12px 5px;
             text-align: center;
         }
 
@@ -47,61 +45,88 @@
             display: inline-block;
             color: white;
             text-decoration: none;
-            margin: 5px 9px;
+            padding: 8px 11px;
             font-size: 14px;
-            font-weight: bold;
+            border-radius: 5px;
         }
 
-        nav a:hover {
-            color: #c8f2d8;
+        nav a:hover,
+        nav a.active {
+            background: #168052;
         }
 
         .hero {
             text-align: center;
-            padding: 45px 18px;
-            background: #e4f0e9;
+            padding: 50px 18px;
+            background: linear-gradient(135deg, #e4f4e9, #f7fcf8);
+        }
+
+        .badge {
+            display: inline-block;
+            background: #087b50;
+            color: white;
+            padding: 7px 18px;
+            border-radius: 25px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 12px;
         }
 
         .hero h2 {
-            color: #075e46;
-            font-size: 27px;
-            margin-top: 0;
+            color: #075c3b;
+            font-size: 32px;
+            margin: 8px 0 12px;
         }
 
         .hero p {
-            max-width: 650px;
+            max-width: 680px;
             margin: 10px auto;
+            font-size: 16px;
         }
 
         .section {
             background: white;
-            max-width: 760px;
-            margin: 24px auto;
-            padding: 25px;
-            border-radius: 12px;
-            box-shadow: 0 3px 12px #0000000d;
+            max-width: 850px;
+            margin: 25px auto;
+            padding: 28px;
+            border-radius: 14px;
+            border-top: 4px solid #087b50;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
         }
 
         .section h2 {
-            color: #075e46;
+            color: #075c3b;
             margin-top: 0;
+            font-size: 23px;
         }
 
         .button {
             display: inline-block;
-            background: #075e46;
+            background: #075c3b;
             color: white;
             text-decoration: none;
-            padding: 10px 22px;
-            border-radius: 6px;
+            padding: 11px 22px;
+            border-radius: 7px;
             margin-top: 12px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #087b50;
+        }
+
+        .contact-link {
+            color: #087b50;
+            font-weight: bold;
+            text-decoration: none;
         }
 
         footer {
-            background: #064b39;
+            background: #06482f;
             color: white;
             text-align: center;
-            padding: 22px 12px;
+            padding: 25px 12px;
             margin-top: 35px;
         }
 
@@ -109,22 +134,18 @@
             margin: 5px;
         }
 
-        @media (max-width: 480px) {
+        @media (max-width: 600px) {
             header h1 {
                 font-size: 26px;
             }
 
             .hero h2 {
-                font-size: 23px;
+                font-size: 25px;
             }
 
             .section {
-                margin: 16px 12px;
+                margin: 18px 14px;
                 padding: 20px;
-            }
-
-            nav a {
-                margin: 5px 7px;
             }
         }
     </style>
@@ -138,88 +159,89 @@
     </header>
 
     <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#academics">Academics</a>
-        <a href="#admissions">Admissions</a>
-        <a href="#events">Events & Gallery</a>
-        <a href="#contact">Contact</a>
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="gallery.html">Gallery &amp; Events</a>
+        <a href="contact.html">Contact Us</a>
     </nav>
 
     <main>
 
-        <section class="hero" id="home">
+        <section class="hero">
+            <span class="badge">ADMISSIONS OPEN</span>
             <h2>Welcome to Madrasa Al-Islah</h2>
             <p>
                 Welcome to the official website of Madrasa Al-Islah.
-                We aim to provide quality education, strong moral values,
-                and a positive learning environment for our students.
+                We provide a balanced education combining Islamic studies,
+                general education, and Arabic &amp; English speaking skills.
             </p>
-            <a class="button" href="#about">Discover Our Madrasa</a>
+            <a class="button" href="admissions.html">Explore Admissions</a>
         </section>
 
-        <section class="section" id="about">
-            <h2>About Us</h2>
+        <section class="section">
+            <h2>About Our Madrasa</h2>
             <p>
                 Madrasa Al-Islah is an educational institution dedicated
-                to learning, character development, and the overall
-                growth of students.
+                to Islamic learning, moral values, discipline, and the overall
+                growth of students in a supportive environment.
             </p>
-            <p>
-                Information about our history, mission, facilities,
-                and educational activities will be published here.
-            </p>
+            <a class="button" href="about.html">Read More About Us</a>
         </section>
 
-        <section class="section" id="academics">
-            <h2>Academics</h2>
+        <section class="section">
+            <h2>Our Academic System</h2>
             <p>
-                Learn about our curriculum, teaching methods,
-                academic programmes, and educational environment.
+                We offer Alimiyyah education up to Haftum, Hifz-ul-Quran,
+                and English-medium general education from Class III to Class VIII,
+                along with hostel facilities and daily Sunnah practice.
             </p>
-            <p>
-                Details of our teachers and their qualifications
-                will be added here after verification.
-            </p>
+            <a class="button" href="academics.html">View Academics</a>
         </section>
 
-        <section class="section" id="admissions">
-            <h2>Admissions</h2>
+        <section class="section">
+            <h2>Our Respected Teachers</h2>
             <p>
-                Find information about the admission process,
-                eligibility requirements, required documents,
-                and applicable fees.
+                Our students are guided by experienced and dedicated scholars
+                and teachers led by Principal Dr. Bilal Ahmed, Muhtamim
+                Maulana Abdul Khaleq, and Vice Principal Mufti Hedayatullah Nadwi.
             </p>
-            <p>
-                Please contact the madrasa for the latest
-                admission details.
-            </p>
+            <a class="button" href="teachers.html">Meet Our Teachers</a>
         </section>
 
-        <section class="section" id="events">
-            <h2>Events & Gallery</h2>
+        <section class="section">
+            <h2>Admissions &amp; Special Programmes</h2>
             <p>
-                Explore photographs and updates from madrasa
-                programmes, award ceremonies, educational events,
-                and other activities.
+                Admissions are open for Alimiyyah, Hifz, and General Education.
+                We also offer a special 5-year programme for Hifz students and
+                prepare students for Darul Uloom Deoband and Nadwatul Ulama.
             </p>
-            <p>
-                Official photographs will be added here.
-            </p>
+            <a class="button" href="admissions.html">Admission Details</a>
         </section>
 
-        <section class="section" id="contact">
+        <section class="section">
+            <h2>Gallery &amp; Achievements</h2>
+            <p>
+                Explore photographs of our management committee, teachers,
+                annual programmes, and North East India board examination achievers.
+            </p>
+            <a class="button" href="gallery.html">Visit Gallery</a>
+        </section>
+
+        <section class="section">
             <h2>Contact Us</h2>
-            <p><strong>Address:</strong> Add the madrasa's full address here.</p>
-            <p><strong>Phone:</strong> Add the official contact number here.</p>
-            <p><strong>Email:</strong> Add the official email address here.</p>
+            <p><strong>Address:</strong> Near Longai Bridge, Near Bagher Mokam, Nilambazar, Karimganj (Sribhumi) District, Assam, India.</p>
+            <p><strong>Phone:</strong> <a class="contact-link" href="tel:+917399771555">+91 7399771555</a></p>
+            <a class="button" href="contact.html">View Map &amp; Contact</a>
         </section>
 
     </main>
 
     <footer>
-        <p>Madrasa Al-Islah</p>
-        <p>Knowledge, Character and Service</p>
+        <p><strong>Madrasa Al-Islah</strong></p>
+        <p>Islamic Education &amp; General Education</p>
         <p>&copy; 2026 Madrasa Al-Islah. All rights reserved.</p>
     </footer>
 
