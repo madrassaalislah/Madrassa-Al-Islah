@@ -98,8 +98,8 @@
         .slider-heading {
             text-align: center;
             color: #075c3b;
-            font-size: 26px;
-            margin: 30px 0 14px;
+            font-size: 25px;
+            margin: 10px 0 14px;
             font-weight: bold;
         }
         .slider-box {
@@ -153,30 +153,11 @@
         }
         .dot1.active, .dot2.active { background-color: #087b50; width: 24px; border-radius: 5px; }
 
-        /* Hero & Compact Shortcut Sections */
-        .hero {
-            text-align: center;
-            padding: 35px 18px;
-            background: linear-gradient(135deg, #e4f4e9, #f7fcf8);
-            margin-top: 28px;
-        }
-        .badge {
-            display: inline-block;
-            background: #087b50;
-            color: white;
-            padding: 6px 16px;
-            border-radius: 25px;
-            font-size: 13px;
-            font-weight: bold;
-            margin-bottom: 10px;
-        }
-        .hero h2 { color: #075c3b; font-size: 28px; margin: 6px 0 10px; }
-        .hero p { max-width: 650px; margin: 8px auto; font-size: 15px; }
-
+        /* Compact Sections */
         .section {
             background: white;
             max-width: 850px;
-            margin: 20px auto;
+            margin: 22px auto;
             padding: 22px 25px;
             border-radius: 12px;
             border-top: 4px solid #087b50;
@@ -216,8 +197,7 @@
             nav a { padding: 7px 11px; font-size: 13px; }
             .slider-box img { height: 230px; }
             .caption { font-size: 13px; padding: 20px 10px 10px; }
-            .slider-heading { font-size: 22px; }
-            .hero h2 { font-size: 23px; }
+            .slider-heading { font-size: 21px; }
             .section { margin: 16px 14px; padding: 18px; }
         }
     </style>
@@ -246,7 +226,7 @@
     </nav>
 
     <main>
-        <!-- FIRST SLIDER: MAIN CAMPUS (3 PHOTOS) -->
+        <!-- 1ST SLIDER: MAIN CAMPUS (3 PHOTOS) -->
         <div class="slider-wrapper">
             <div class="slider-box">
                 <div class="slide1 active">
@@ -270,8 +250,28 @@
                 <span class="dot1" onclick="currentSlide1(2)"></span>
             </div>
         </div>
+                <!-- 4. ABOUT US -->
+        <section class="section">
+            <h2>About Us</h2>
+            <p>Dedicated to Islamic learning, moral values, discipline, and character building in a supportive environment.</p>
+            <a class="button" href="about.html">Read More</a>
+        </section>
 
-        <!-- SECOND SLIDER: GALLERY & EVENTS (5 PHOTOS) -->
+        <!-- 5. OUR TEACHERS -->
+        <section class="section">
+            <h2>Our Teachers</h2>
+            <p>Guided by experienced scholars led by Principal Dr. Bilal Ahmed, Muhtamim Maulana Abdul Khaleq, and Vice Principal Mufti Hedayatullah Nadwi.</p>
+            <a class="button" href="teachers.html">Meet Our Teachers</a>
+        </section>
+
+        <!-- 6. ACADEMICS -->
+        <section class="section">
+            <h2>Academics</h2>
+            <p>Alimiyyah up to Haftum, Hifz-ul-Quran, General Education (Class III–VIII), hostel facilities, and daily Sunnah practice.</p>
+            <a class="button" href="academics.html">View Academics</a>
+        </section>
+
+        <!-- 7. GALLERY & EVENTS SLIDER (5 PHOTOS) -->
         <div class="slider-wrapper">
             <h2 class="slider-heading">Gallery &amp; Events</h2>
             <div class="slider-box">
@@ -292,4 +292,81 @@
                     <div class="caption">Islamic &amp; Academic Activities</div>
                 </div>
                 <div class="slide2">
-                    
+                    <img src="event5.png" alt="Event 5">
+                    <div class="caption">Memorable Moments at Madrassa Al-Islah</div>
+                </div>
+                <button class="prev" onclick="moveSlide2(-1)">&#10094;</button>
+                <button class="next" onclick="moveSlide2(1)">&#10095;</button>
+            </div>
+            <div class="dots">
+                <span class="dot2 active" onclick="currentSlide2(0)"></span>
+                <span class="dot2" onclick="currentSlide2(1)"></span>
+                <span class="dot2" onclick="currentSlide2(2)"></span>
+                <span class="dot2" onclick="currentSlide2(3)"></span>
+                <span class="dot2" onclick="currentSlide2(4)"></span>
+            </div>
+            <div style="text-align: center; margin-top: 14px;">
+                <a class="button" href="gallery.html">View Full Gallery</a>
+            </div>
+        </div>
+
+        <!-- 8. ADMISSIONS -->
+        <section class="section">
+            <h2>Admissions</h2>
+            <p>Open for Alimiyyah, Hifz, and General Education, including a special 5-year Hifz programme and preparation for Deoband &amp; Nadwatul Ulama.</p>
+            <a class="button" href="admissions.html">Admission Details</a>
+        </section>
+
+        <!-- 9. CONTACT US -->
+        <section class="section">
+            <h2>Contact Us</h2>
+            <p><strong>Address:</strong> Near Longai Bridge, Near Bagher Mokam, Nilambazar, Karimganj (Sribhumi), Assam.</p>
+            <p><strong>Phone:</strong> <a class="contact-link" href="tel:+917399771555">+91 7399771555</a></p>
+            <a class="button" href="contact.html">View Map &amp; Contact</a>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Madrassa Al-Islah</strong></p>
+        <p>Islamic Education &amp; General Education</p>
+        <p>&copy; 2026 Madrassa Al-Islah. All rights reserved.</p>
+    </footer>
+
+    <script>
+        /* First Slider Script (3 Photos) */
+        let idx1 = 0;
+        const slides1 = document.querySelectorAll('.slide1');
+        const dots1 = document.querySelectorAll('.dot1');
+
+        function showSlide1(n) {
+            if (n >= slides1.length) idx1 = 0;
+            if (n < 0) idx1 = slides1.length - 1;
+            slides1.forEach(s => s.classList.remove('active'));
+            dots1.forEach(d => d.classList.remove('active'));
+            slides1[idx1].classList.add('active');
+            dots1[idx1].classList.add('active');
+        }
+        function moveSlide1(step) { idx1 += step; showSlide1(idx1); }
+        function currentSlide1(n) { idx1 = n; showSlide1(idx1); }
+        setInterval(() => { moveSlide1(1); }, 3500);
+
+        /* Second Slider Script (5 Gallery Photos) */
+        let idx2 = 0;
+        const slides2 = document.querySelectorAll('.slide2');
+        const dots2 = document.querySelectorAll('.dot2');
+
+        function showSlide2(n) {
+            if (n >= slides2.length) idx2 = 0;
+            if (n < 0) idx2 = slides2.length - 1;
+            slides2.forEach(s => s.classList.remove('active'));
+            dots2.forEach(d => d.classList.remove('active'));
+            slides2[idx2].classList.add('active');
+            dots2[idx2].classList.add('active');
+        }
+        function moveSlide2(step) { idx2 += step; showSlide2(idx2); }
+        function currentSlide2(n) { idx2 = n; showSlide2(idx2); }
+        setInterval(() => { moveSlide2(1); }, 4000);
+    </script>
+
+</body>
+</html>
