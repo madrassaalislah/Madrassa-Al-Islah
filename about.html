@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us | Madrasa Al-Islah</title>
+    <title>About Us | Madrassa Al-Islah</title>
 
     <style>
         * {
@@ -13,93 +12,192 @@
 
         body {
             margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f4f7f5;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #eef6f1;
             color: #25332e;
             line-height: 1.8;
         }
 
+        /* Header with Dual Logos (Same as Home Page) */
         header {
-            background: #075e46;
+            background: linear-gradient(135deg, #06482f, #087b50);
             color: white;
-            text-align: center;
-            padding: 35px 15px;
+            padding: 25px 15px;
+            border-bottom: 4px solid #e0a800;
         }
 
-        header h1 {
+        .header-container {
+            max-width: 1000px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+        }
+
+        .header-logo {
+            width: 85px;
+            height: 85px;
+            border-radius: 50%;
+            object-fit: cover;
+            background: white;
+            padding: 3px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+            flex-shrink: 0;
+        }
+
+        .header-title {
+            text-align: center;
+            flex-grow: 1;
+        }
+
+        .header-title h1 {
             margin: 0;
-            font-size: 30px;
+            font-size: 32px;
+            letter-spacing: 0.5px;
         }
 
+        .header-title p {
+            margin: 6px 0 0;
+            font-size: 16px;
+            color: #e2f5ea;
+        }
+
+        /* Box Button Navigation Bar (Same as Home Page) */
         nav {
-            background: #064b39;
+            background: #043c27;
+            padding: 14px 10px;
             text-align: center;
-            padding: 14px 5px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
         }
 
         nav a {
+            display: inline-block;
+            background: #086944;
             color: white;
             text-decoration: none;
-            display: inline-block;
-            margin: 5px 10px;
+            padding: 9px 15px;
             font-size: 14px;
+            font-weight: bold;
+            border: 1px solid #1aa36d;
+            border-radius: 8px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+            transition: all 0.25s ease;
         }
 
+        nav a:hover {
+            background: #168052;
+            border-color: #ffd147;
+            transform: translateY(-2px);
+        }
+
+        nav a.active {
+            background: #e0a800;
+            color: #043c27;
+            border-color: #ffffff;
+            box-shadow: 0 4px 10px rgba(224, 168, 0, 0.4);
+        }
+
+        /* Hero Banner */
         .hero {
-            background: #e4f0e9;
+            background: linear-gradient(135deg, #dff0e6, #f5fbf7);
             text-align: center;
             padding: 35px 18px;
+            border-bottom: 2px solid #cbe3d5;
         }
 
         .hero h2 {
-            color: #075e46;
-            font-size: 28px;
-            margin: 0;
+            color: #06482f;
+            font-size: 29px;
+            margin: 0 0 8px;
         }
 
+        .hero p {
+            margin: 0;
+            color: #365245;
+            font-size: 16px;
+        }
+
+        /* 3D Styled Content Cards */
         .content {
             max-width: 850px;
-            margin: 25px auto;
+            margin: 28px auto;
             padding: 0 15px;
         }
 
         .card {
-            background: white;
-            padding: 25px;
-            margin-bottom: 20px;
-            border-radius: 12px;
-            box-shadow: 0 3px 12px #0000000d;
+            background: linear-gradient(180deg, #ffffff 0%, #f8fcfa 100%);
+            padding: 25px 28px;
+            margin-bottom: 24px;
+            border-radius: 14px;
+            border-top: 4px solid #087b50;
+            border-left: 1px solid #d4e8dc;
+            border-right: 1px solid #d4e8dc;
+            border-bottom: 5px solid #06482f;
+            box-shadow: 0 8px 18px rgba(6, 72, 47, 0.12), 0 2px 5px rgba(0, 0, 0, 0.06);
+            transition: transform 0.25s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
         }
 
         .card h2 {
-            color: #075e46;
+            color: #06482f;
             margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 22px;
+            border-bottom: 2px solid #e2f0e8;
+            padding-bottom: 6px;
+        }
+
+        .card p {
+            margin: 8px 0;
+            color: #263b30;
         }
 
         .back-button {
             display: inline-block;
-            background: #075e46;
+            background: linear-gradient(135deg, #06482f, #087b50);
             color: white;
             text-decoration: none;
-            padding: 10px 18px;
-            border-radius: 6px;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+            border-bottom: 3px solid #032b1c;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: all 0.25s ease;
+        }
+
+        .back-button:hover {
+            background: #e0a800;
+            color: #043c27;
+            border-bottom-color: #9e7600;
         }
 
         footer {
-            background: #064b39;
+            background: #06482f;
             color: white;
             text-align: center;
-            padding: 20px 10px;
+            padding: 24px 12px;
+            margin-top: 35px;
         }
 
-        @media (max-width: 480px) {
-            header h1 {
-                font-size: 25px;
-            }
+        footer p {
+            margin: 5px;
+        }
 
-            .card {
-                padding: 18px;
-            }
+        @media (max-width: 600px) {
+            .header-logo { width: 55px; height: 55px; }
+            .header-title h1 { font-size: 20px; }
+            .header-title p { font-size: 12px; }
+            nav { gap: 6px; padding: 10px 6px; }
+            nav a { padding: 7px 11px; font-size: 13px; }
+            .hero h2 { font-size: 24px; }
+            .card { padding: 20px; }
         }
     </style>
 </head>
@@ -107,18 +205,24 @@
 <body>
 
     <header>
-        <h1>Madrasa Al-Islah</h1>
-        <p>Knowledge • Character • A Better Future</p>
+        <div class="header-container">
+            <img src="logo1.png" alt="Left Logo" class="header-logo">
+            <div class="header-title">
+                <h1>Madrassa Al-Islah</h1>
+                <p>Knowledge • Character • A Better Future</p>
+            </div>
+            <img src="logo2.png" alt="Right Logo" class="header-logo">
+        </div>
     </header>
 
     <nav>
         <a href="index.html">Home</a>
-        <a href="about.html">About Us</a>
+        <a href="about.html" class="active">About Us</a>
         <a href="teachers.html">Teachers</a>
         <a href="academics.html">Academics</a>
         <a href="admissions.html">Admissions</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="contact.html">Contact</a>
+        <a href="gallery.html">Gallery &amp; Events</a>
+        <a href="contact.html">Contact Us</a>
     </nav>
 
     <section class="hero">
@@ -192,7 +296,7 @@
     </main>
 
     <footer>
-        <p>Madrasa Al-Islah</p>
+        <p><strong>Madrassa Al-Islah</strong></p>
         <p>Knowledge • Character • Service</p>
         <p>&copy; 2026 Madrasa Al-Islah. All rights reserved.</p>
     </footer>
