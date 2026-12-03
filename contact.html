@@ -1,438 +1,433 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-<meta charset="UTF-8">
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Madrassa Al-Islah</title>
 
-<title>Contact Us | Madrasa Al-Islah</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-<style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #eef6f1;
+            color: #25332e;
+            line-height: 1.7;
+        }
 
-* {
-  box-sizing: border-box;
-}
+        /* Header with Dual Logos (Same as All Other Pages) */
+        header {
+            background: linear-gradient(135deg, #06482f, #087b50);
+            color: white;
+            padding: 25px 15px;
+            border-bottom: 4px solid #e0a800;
+        }
 
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f5f9f6;
-  color: #263b30;
-  line-height: 1.7;
-}
+        .header-container {
+            max-width: 1000px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+        }
 
-header {
-  background: linear-gradient(
-    135deg,
-    #06482f,
-    #087b50
-  );
-  color: white;
-  text-align: center;
-  padding: 30px 15px;
-}
+        .header-logo {
+            width: 85px;
+            height: 85px;
+            border-radius: 50%;
+            object-fit: cover;
+            background: white;
+            padding: 3px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+            flex-shrink: 0;
+        }
 
-header h1 {
-  margin: 0;
-  font-size: 30px;
-}
+        .header-title {
+            text-align: center;
+            flex-grow: 1;
+        }
 
-header p {
-  margin: 8px 0 0;
-}
+        .header-title h1 {
+            margin: 0;
+            font-size: 32px;
+            letter-spacing: 0.5px;
+        }
 
-nav {
-  background: #043c27;
-  text-align: center;
-  padding: 12px 5px;
-}
+        .header-title p {
+            margin: 6px 0 0;
+            font-size: 16px;
+            color: #e2f5ea;
+        }
 
-nav a {
-  display: inline-block;
-  color: white;
-  text-decoration: none;
-  padding: 8px 10px;
-  font-size: 14px;
-  border-radius: 5px;
-}
+        /* Box Button Navigation Bar */
+        nav {
+            background: #043c27;
+            padding: 14px 10px;
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
 
-nav a:hover,
-nav a.active {
-  background: #168052;
-}
+        nav a {
+            display: inline-block;
+            background: #086944;
+            color: white;
+            text-decoration: none;
+            padding: 9px 15px;
+            font-size: 14px;
+            font-weight: bold;
+            border: 1px solid #1aa36d;
+            border-radius: 8px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+            transition: all 0.25s ease;
+        }
 
-.hero {
-  background: linear-gradient(
-    135deg,
-    #e4f4e9,
-    #f7fcf8
-  );
-  text-align: center;
-  padding: 45px 18px;
-}
+        nav a:hover {
+            background: #168052;
+            border-color: #ffd147;
+            transform: translateY(-2px);
+        }
 
-.hero h2 {
-  color: #075c3b;
-  font-size: 34px;
-  margin: 0 0 12px;
-}
+        nav a.active {
+            background: #e0a800;
+            color: #043c27;
+            border-color: #ffffff;
+            box-shadow: 0 4px 10px rgba(224, 168, 0, 0.4);
+        }
 
-.hero p {
-  max-width: 650px;
-  margin: auto;
-}
+        /* Hero Banner */
+        .hero {
+            background: linear-gradient(135deg, #dff0e6, #f5fbf7);
+            text-align: center;
+            padding: 40px 18px;
+            border-bottom: 2px solid #cbe3d5;
+        }
 
-main {
-  max-width: 1050px;
-  margin: auto;
-  padding: 35px 16px;
-}
+        .hero h2 {
+            color: #06482f;
+            font-size: 31px;
+            margin: 0 0 10px;
+        }
 
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 22px;
-}
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: #365245;
+            font-size: 16px;
+        }
 
-.contact-card {
-  background: white;
-  padding: 27px;
-  border-radius: 14px;
-  border-top: 4px solid #087b50;
-  box-shadow: 0 5px 18px rgba(0,0,0,0.06);
-}
+        main {
+            max-width: 1050px;
+            margin: auto;
+            padding: 32px 16px;
+        }
 
-.contact-card h3 {
-  color: #075c3b;
-  font-size: 22px;
-  margin-top: 0;
-}
+        /* 3D Contact Cards Grid */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
 
-.contact-card a {
-  color: #087b50;
-  font-weight: bold;
-  text-decoration: none;
-}
+        .contact-card {
+            background: linear-gradient(180deg, #ffffff 0%, #f8fcfa 100%);
+            padding: 26px 28px;
+            border-radius: 15px;
+            border-top: 4px solid #087b50;
+            border-left: 1px solid #d4e8dc;
+            border-right: 1px solid #d4e8dc;
+            border-bottom: 5px solid #06482f;
+            box-shadow: 0 8px 18px rgba(6, 72, 47, 0.12), 0 2px 5px rgba(0, 0, 0, 0.06);
+            transition: transform 0.25s ease;
+        }
 
-.number {
-  font-size: 21px;
-  font-weight: bold;
-}
+        .contact-card:hover {
+            transform: translateY(-3px);
+        }
 
-.pending {
-  color: #75867a;
-  font-style: italic;
-}
+        .contact-card h3 {
+            color: #06482f;
+            font-size: 22px;
+            margin-top: 0;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #e2f0e8;
+            padding-bottom: 6px;
+        }
 
-.map-section {
-  background: white;
-  margin-top: 30px;
-  padding: 25px;
-  border-radius: 14px;
-  box-shadow: 0 5px 18px rgba(0,0,0,0.06);
-}
+        .contact-card a {
+            color: #087b50;
+            font-weight: bold;
+            text-decoration: none;
+        }
 
-.map-section h2 {
-  text-align: center;
-  color: #075c3b;
-  margin-top: 0;
-}
+        .number {
+            font-size: 21px;
+            font-weight: bold;
+        }
 
-.map-section p {
-  text-align: center;
-}
+        .pending {
+            color: #75867a;
+            font-style: italic;
+        }
 
-.map-container {
-  width: 100%;
-  height: 380px;
-  overflow: hidden;
-  border-radius: 12px;
-  border: 2px solid #d5e8da;
-  margin-top: 20px;
-}
+        /* 3D Map Section */
+        .map-section {
+            background: linear-gradient(180deg, #ffffff 0%, #f8fcfa 100%);
+            margin-top: 32px;
+            padding: 28px 25px;
+            border-radius: 15px;
+            border-top: 4px solid #087b50;
+            border-left: 1px solid #d4e8dc;
+            border-right: 1px solid #d4e8dc;
+            border-bottom: 5px solid #06482f;
+            box-shadow: 0 8px 18px rgba(6, 72, 47, 0.12);
+        }
 
-.map-container iframe {
-  width: 100%;
-  height: 100%;
-  border: 0;
-}
+        .map-section h2 {
+            text-align: center;
+            color: #06482f;
+            margin-top: 0;
+            font-size: 25px;
+        }
 
-.map-button {
-  text-align: center;
-  margin-top: 25px;
-}
+        .map-section p {
+            text-align: center;
+            color: #365245;
+        }
 
-.map-button a {
-  display: inline-block;
-  background: #087b50;
-  color: white;
-  text-decoration: none;
-  padding: 13px 25px;
-  border-radius: 8px;
-  font-weight: bold;
-}
+        .map-container {
+            width: 100%;
+            height: 380px;
+            overflow: hidden;
+            border-radius: 12px;
+            border: 2px solid #cbe3d5;
+            margin-top: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
 
-.map-button a:hover {
-  background: #06482f;
-}
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
 
-.location-note {
-  background: #e5f3e9;
-  border-radius: 12px;
-  padding: 20px;
-  margin-top: 25px;
-  text-align: center;
-}
+        .map-button {
+            text-align: center;
+            margin-top: 24px;
+        }
 
-.location-note h3 {
-  color: #075c3b;
-  margin-top: 0;
-}
+        .map-button a {
+            display: inline-block;
+            background: linear-gradient(135deg, #087b50, #06482f);
+            color: white;
+            text-decoration: none;
+            padding: 13px 26px;
+            border-radius: 8px;
+            font-weight: bold;
+            border-bottom: 3px solid #032b1c;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: all 0.25s ease;
+        }
 
-.home-button {
-  text-align: center;
-  margin-top: 30px;
-}
+        .map-button a:hover {
+            background: #e0a800;
+            color: #043c27;
+            border-bottom-color: #9e7600;
+        }
 
-.home-button a {
-  display: inline-block;
-  background: #075c3b;
-  color: white;
-  text-decoration: none;
-  padding: 12px 25px;
-  border-radius: 8px;
-}
+        /* 3D Location Note Box */
+        .location-note {
+            background: linear-gradient(180deg, #ffffff 0%, #f4faf6 100%);
+            border-radius: 14px;
+            padding: 24px;
+            margin-top: 30px;
+            text-align: center;
+            border-top: 4px solid #e0a800;
+            border-left: 1px solid #d4e8dc;
+            border-right: 1px solid #d4e8dc;
+            border-bottom: 5px solid #06482f;
+            box-shadow: 0 6px 15px rgba(6, 72, 47, 0.1);
+        }
 
-footer {
-  background: #06482f;
-  color: white;
-  text-align: center;
-  padding: 25px 12px;
-  margin-top: 30px;
-}
+        .location-note h3 {
+            color: #06482f;
+            margin-top: 0;
+            font-size: 22px;
+        }
 
-footer p {
-  margin: 5px;
-}
+        .home-button {
+            text-align: center;
+            margin-top: 32px;
+        }
 
-@media (max-width: 650px) {
+        .home-button a {
+            display: inline-block;
+            background: linear-gradient(135deg, #06482f, #087b50);
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            border-bottom: 3px solid #032b1c;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: all 0.25s ease;
+        }
 
-  .contact-grid {
-    grid-template-columns: 1fr;
-  }
+        .home-button a:hover {
+            background: #e0a800;
+            color: #043c27;
+            border-bottom-color: #9e7600;
+        }
 
-  header h1 {
-    font-size: 25px;
-  }
+        footer {
+            background: #06482f;
+            color: white;
+            text-align: center;
+            padding: 24px 12px;
+            margin-top: 35px;
+        }
 
-  .hero h2 {
-    font-size: 28px;
-  }
+        footer p {
+            margin: 5px;
+        }
 
-  .contact-card {
-    padding: 22px;
-  }
+        @media (max-width: 650px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero h2 {
+                font-size: 25px;
+            }
+            .contact-card {
+                padding: 20px;
+            }
+            .map-section {
+                padding: 18px 15px;
+            }
+            .map-container {
+                height: 300px;
+            }
+        }
 
-  .map-section {
-    padding: 15px;
-  }
-
-  .map-container {
-    height: 300px;
-  }
-
-}
-
-</style>
-
+        @media (max-width: 600px) {
+            .header-logo { width: 55px; height: 55px; }
+            .header-title h1 { font-size: 20px; }
+            .header-title p { font-size: 12px; }
+            nav { gap: 6px; padding: 10px 6px; }
+            nav a { padding: 7px 11px; font-size: 13px; }
+        }
+    </style>
 </head>
 
 <body>
 
-<header>
+    <header>
+        <div class="header-container">
+            <img src="logo1.png" alt="Left Logo" class="header-logo">
+            <div class="header-title">
+                <h1>Madrassa Al-Islah</h1>
+                <p>Islamic Education &amp; General Education</p>
+            </div>
+            <img src="logo2.png" alt="Right Logo" class="header-logo">
+        </div>
+    </header>
 
-  <h1>Madrasa Al-Islah</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="gallery.html">Gallery &amp; Events</a>
+        <a href="contact.html" class="active">Contact Us</a>
+    </nav>
 
-  <p>
-    Islamic Education & General Education
-  </p>
+    <section class="hero">
+        <h2>Contact Us</h2>
+        <p>
+            Get in touch with Madrasa Al-Islah
+            for information about admissions,
+            education, and other enquiries.
+        </p>
+    </section>
 
-</header>
+    <main>
 
-<nav>
+        <div class="contact-grid">
 
-  <a href="index.html">Home</a>
+            <!-- MADRASA ADDRESS -->
+            <div class="contact-card">
+                <h3>Our Address</h3>
+                <p><strong>Madrasa Al-Islah</strong></p>
+                <p>
+                    Near Longai Bridge,<br>
+                    Near Bagher Mokam,<br>
+                    Nilambazar,<br>
+                    Karimganj (Sribhumi) ,<br>
+                    Assam, India.
+        <!-- GOOGLE MAP SECTION -->
+        <section class="map-section">
+            <h2>Find Us on Google Maps</h2>
+            <p>
+                Locate Madrasa Al-Islah near
+                Longai Bridge and Bagher Mokam,
+                Nilambazar, Assam.
+            </p>
 
-  <a href="about.html">About Us</a>
+            <div class="map-container">
+                <iframe
+                    title="Map search for Madrasa Al-Islah"
+                    src="https://maps.google.com/maps?q=Madrasa%20Al-Islah%20near%20Longai%20Bridge%20Nilambazar%20Assam&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen>
+                </iframe>
+            </div>
 
-  <a href="teachers.html">Teachers</a>
+            <div class="map-button">
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Madrasa%20Al-Islah%20near%20Longai%20Bridge%20Nilambazar%20Assam"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    View on Google Maps
+                </a>
+            </div>
+        </section>
 
-  <a href="academics.html">Academics</a>
+        <!-- LOCATION INFORMATION -->
+        <section class="location-note">
+            <h3>Visit Our Madrasa</h3>
+            <p>
+                Madrasa Al-Islah is situated
+                near Longai Bridge and
+                Bagher Mokam in Nilambazar,
+                Karimganj (Sribhumi) 
+                Assam, India.
+            </p>
+            <p>
+                Parents and visitors are welcome
+                to contact the madrasa
+                for further information.
+            </p>
+        </section>
 
-  <a href="admissions.html">Admissions</a>
+        <div class="home-button">
+            <a href="index.html">&larr; Back to Home</a>
+        </div>
 
-  <a href="gallery.html">Gallery & Events</a>
+    </main>
 
-  <a href="contact.html" class="active">
-    Contact Us
-  </a>
-
-</nav>
-
-<section class="hero">
-
-  <h2>Contact Us</h2>
-
-  <p>
-    Get in touch with Madrasa Al-Islah
-    for information about admissions,
-    education, and other enquiries.
-  </p>
-
-</section>
-
-<main>
-
-<div class="contact-grid">
-
-  <!-- MADRASA ADDRESS -->
-
-  <div class="contact-card">
-
-    <h3>Our Address</h3>
-
-    <p>
-      <strong>Madrasa Al-Islah</strong>
-    </p>
-
-    <p>
-      Near Longai Bridge,<br>
-      Near Bagher Mokam,<br>
-      Nilambazar,<br>
-      Karimganj (Sribhumi) District,<br>
-      Assam, India.
-    </p>
-
-  </div>
-
-  <!-- CONTACT NUMBERS -->
-
-  <div class="contact-card">
-
-    <h3>Contact Numbers</h3>
-
-    <p>
-      <strong>Primary Contact:</strong>
-    </p>
-
-    <p class="number">
-
-      <a href="tel:+917399771555">
-        +91 7399771555
-      </a>
-
-    </p>
-
-    <p>
-      <strong>Additional Contact:</strong>
-    </p>
-
-    <p class="pending">
-      Number will be added soon.
-    </p>
-
-  </div>
-
-</div>
-
-<!-- GOOGLE MAP SECTION -->
-
-<section class="map-section">
-
-  <h2>Find Us on Google Maps</h2>
-
-  <p>
-    Locate Madrasa Al-Islah near
-    Longai Bridge and Bagher Mokam,
-    Nilambazar, Assam.
-  </p>
-
-  <div class="map-container">
-
-    <iframe
-      title="Map search for Madrasa Al-Islah"
-      src="https://maps.google.com/maps?q=Madrasa%20Al-Islah%20near%20Longai%20Bridge%20Nilambazar%20Assam&t=&z=15&ie=UTF8&iwloc=&output=embed"
-      loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade"
-      allowfullscreen>
-    </iframe>
-
-  </div>
-
-  <div class="map-button">
-
-    <a
-      href="https://www.google.com/maps/search/?api=1&query=Madrasa%20Al-Islah%20near%20Longai%20Bridge%20Nilambazar%20Assam"
-      target="_blank"
-      rel="noopener noreferrer">
-
-      View on Google Maps
-
-    </a>
-
-  </div>
-
-</section>
-
-<!-- LOCATION INFORMATION -->
-
-<section class="location-note">
-
-  <h3>Visit Our Madrasa</h3>
-
-  <p>
-    Madrasa Al-Islah is situated
-    near Longai Bridge and
-    Bagher Mokam in Nilambazar,
-    Karimganj (Sribhumi) District,
-    Assam, India.
-  </p>
-
-  <p>
-    Parents and visitors are welcome
-    to contact the madrasa
-    for further information.
-  </p>
-
-</section>
-
-<div class="home-button">
-
-  <a href="index.html">
-    Back to Home
-  </a>
-
-</div>
-
-</main>
-
-<footer>
-
-  <p>
-    <strong>Madrasa Al-Islah</strong>
-  </p>
-
-  <p>
-    Islamic Education & General Education
-  </p>
-
-  <p>
-    &copy; 2026 Madrasa Al-Islah.
-    All Rights Reserved.
-  </p>
-
-</footer>
+    <footer>
+        <p><strong>Madrassa Al-Islah</strong></p>
+        <p>Islamic Education &amp; General Education</p>
+        <p>&copy; 2026 Madrassa Al-Islah. All Rights Reserved.</p>
+    </footer>
 
 </body>
-</html>
+</html>     
